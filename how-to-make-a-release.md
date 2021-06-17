@@ -34,7 +34,7 @@
 
     $ make check-short
     $ git commit --amend .
-    $ git push # get CI testing going early
+    $ git push origin HEAD # get CI testing going early
 
 # Check package from github
 
@@ -50,7 +50,13 @@ Todo: turn this into a script in `admin-tools`
 
 # Make sure pyenv is running and check versions
 
-    $ pyenv local && source admin-tools/check-versions.sh
+    $ admin-tools/check-newer-versions.sh
+
+# Switch to python-3.2, sync that up 
+
+    $ source admin-tools/setup-python-3.2.sh
+    $ git merge master
+
 
 # Make packages
 
