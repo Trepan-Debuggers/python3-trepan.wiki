@@ -76,3 +76,7 @@ Check on https://pypi.org/project/trepan3k/
 # Move dist files to uploaded
 
 	$ mv -v dist/trepan3k-${__version__}* dist/uploaded
+
+# Bump version do dev
+
+In xdis/version.py bump number and add .dev0`.
