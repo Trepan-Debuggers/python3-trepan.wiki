@@ -1,20 +1,3 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Get latest sources:](#get-latest-sources)
-- [Change version in trepan/version.py:](#change-version-in-trepanversionpy)
-- [Update ChangeLog:](#update-changelog)
-- [Update NEWS.md from ChangeLog:](#update-newsmd-from-changelog)
-- [Make sure pyenv is running and check versions](#make-sure-pyenv-is-running-and-check-versions)
-- [Make packages](#make-packages)
-- [Check packages](#check-packages)
-- [Release on github](#release-on-github)
-- [Release on github](#release-on-github-1)
-- [Get on PyPI](#get-on-pypi)
-- [Push and Pull tags:](#push-and-pull-tags)
-- [Move dist files to uploaded](#move-dist-files-to-uploaded)
-
-<!-- markdown-toc end -->
 # Get latest sources:
 
     $ git pull
@@ -70,7 +53,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Release on github
 
-Goto https://github.com/rocky/python2-trepan/releases/new
+Goto https://github.com/rocky/python3-trepan/releases/new
 
 Now check the *tagged* release. (Checking the untagged release was previously done).
 
