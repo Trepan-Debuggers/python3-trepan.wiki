@@ -60,7 +60,8 @@ Todo: turn this into a script in `admin-tools`
 
 # Make packages
 
-    $ . ./admin-tools/make-dist.sh
+    $ . ./admin-tools/make-dist-older.sh
+    $ . ./admin-tools/make-dist-newer.sh
 
 # Check packages
 
