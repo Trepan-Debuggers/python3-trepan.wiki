@@ -79,4 +79,4 @@ Check on https://pypi.org/project/trepan3k/
 
 # Bump version do dev
 
-In xdis/version.py bump number and add .dev0`.
+In `trepan/version.py` bump number and add .dev0`.
