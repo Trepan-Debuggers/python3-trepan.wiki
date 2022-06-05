@@ -35,7 +35,7 @@ Todo: turn this into a script in `admin-tools`
 
     $ admin-tools/check-newer-versions.sh
 
-# Switch to python-3.2, sync that up 
+# Switch to python-3.2, sync that up
 
     $ source admin-tools/setup-python-3.2.sh
     $ git merge master
@@ -61,7 +61,7 @@ Todo: turn this into a script in `admin-tools`
 
 	$ git pull # to pull down new tag
 	$ pushd /tmp/gittest
-	$ pip install -e git://github.com/rocky/python3-trepan.git@${__version__}#egg=trepan3k
+	$ pip install -e git+https://github.com/rocky/python3-trepan.git@${__version__}#egg=trepan3k
 	$ trepan3k --version
 	$ trepan3k trepan3k
 	$ pip uninstall trepan3k
