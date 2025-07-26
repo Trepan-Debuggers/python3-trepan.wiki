@@ -17,13 +17,13 @@
 - [Bump version do dev](#bump-version-do-dev)
 
 <!-- markdown-toc end -->
-# Get latest sources:
+# Get the latest sources:
 
     $ git pull
 
 # Change version in trepan/version.py:
 
-	$ emacs trepan/version.py
+    $ emacs trepan/version.py
     $ source trepan/version.py
     $ echo $__version__
     $ git commit -m"Get ready for release $__version__" .
@@ -31,7 +31,6 @@
 # Update ChangeLog:
 
     $ make ChangeLog
-	$ codespell ChangeLog
 
 #  Update NEWS.md from ChangeLog:
 
@@ -73,7 +72,7 @@
     $ admin-tools/check-3.0-3.2-versions.sh
     $ git push origin HEAD
 
-# Check package from github
+# Check package from GitHub
 
 Todo: turn this into a script in `admin-tools`
 
@@ -109,7 +108,7 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-	$ git pull # to pull down new tag
+	$ git pull # to pull down the new tag
 	$ pushd /tmp/gittest
 	$ pip install -e git+https://github.com/rocky/python3-trepan.git@${__version__}#egg=trepan3k
 	$ trepan3k --version
@@ -134,4 +133,4 @@ Check on https://pypi.org/project/trepan3k/
 
 # Bump version do dev
 
-In `trepan/version.py` bump number and add .dev0`.
+In `trepan/version.py`, bump number and add `.dev0`.
