@@ -31,6 +31,7 @@
 # Update ChangeLog:
 
     $ make ChangeLog
+    $ codespell ChangeLog
 
 #  Update NEWS.md from ChangeLog:
 
