@@ -87,12 +87,13 @@ Todo: turn this into a script in `admin-tools`
 
 # Make packages and check
 
-    # $ ./admin-tools/make-dist-3.0-3.2.sh
+    $ ./admin-tools/make-dist-3.0-3.2.sh
     # $ git tag release-python-3.0-$__version__
     $ ./admin-tools/make-dist-3.3-3.5.sh
     $ git tag release-python-3.3-$__version__
     $ ./admin-tools/make-dist-3.6-3.10.sh
     $ git tag release-python-3.6-$__version__
+    $ ./admin-tools/make-dist-3.11.sh
     $ ./admin-tools/make-dist-newest.sh
 
 # Check packages
@@ -128,10 +129,10 @@ Check on https://pypi.org/project/trepan3k/
     $ git push --tags
     $ git pull --tags
 
-# Move dist files to uploaded
+# Move dist files to the``uploaded`` directory
 
 	$ mv -v dist/trepan3k-${__version__}* dist/uploaded
 
-# Bump version do dev
+# Bump version to dev
 
 In `trepan/version.py`, bump number and add `.dev0`.
