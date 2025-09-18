@@ -85,16 +85,18 @@ Todo: turn this into a script in `admin-tools`
 	$ pip uninstall trepan3k
 	$ popd
 
-# Make packages and check
+# Make packages and install locally
 
     $ ./admin-tools/make-dist-3.0-3.2.sh
-    # $ git tag release-python-3.0-$__version__
+    $ (cd dist && pip install *tarball* )
     $ ./admin-tools/make-dist-3.3-3.5.sh
-    $ git tag release-python-3.3-$__version__
+    $ (cd dist && pip install *tarball* )
     $ ./admin-tools/make-dist-3.6-3.10.sh
-    $ git tag release-python-3.6-$__version__
+    $ (cd dist && pip install *tarball* )
     $ ./admin-tools/make-dist-3.11.sh
+    $ (cd dist && pip install *tarball* )
     $ ./admin-tools/make-dist-newest.sh
+    $ (cd dist && pip install *tarball* )
 
 # Check packages
 
@@ -126,7 +128,6 @@ Check on https://pypi.org/project/trepan3k/
 
 # Push and Pull tags:
 
-    $ git push --tags
     $ git pull --tags
 
 # Move dist files to the``uploaded`` directory
