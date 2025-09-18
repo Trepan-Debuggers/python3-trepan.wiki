@@ -111,7 +111,7 @@ Todo: turn this into a script in `admin-tools`
 
 Check on https://pypi.org/project/trepan3k/
 
-# Push and Pull tags:
+# Pull tag:
 
     $ git pull --tags
 
