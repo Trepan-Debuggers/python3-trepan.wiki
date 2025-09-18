@@ -1,22 +1,7 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
+# Look at the PyPI page for errors in documentation
 
-- [Get latest sources:](#get-latest-sources)
-- [Change version in trepan/version.py:](#change-version-in-trepanversionpy)
-- [Update ChangeLog:](#update-changelog)
-- [Update NEWS.md from ChangeLog:](#update-newsmd-from-changelog)
-- [Check package from github](#check-package-from-github)
-- [Make sure pyenv is running and check versions](#make-sure-pyenv-is-running-and-check-versions)
-- [Switch to python-3.2, sync that up](#switch-to-python-32-sync-that-up)
-- [Make packages](#make-packages)
-- [Check packages](#check-packages)
-- [Release on github](#release-on-github)
-- [Get on PyPI](#get-on-pypi)
-- [Push and Pull tags:](#push-and-pull-tags)
-- [Move dist files to uploaded](#move-dist-files-to-uploaded)
-- [Bump version do dev](#bump-version-do-dev)
+Look at https://pypi.org/project/trepan3k/ and check over.
 
-<!-- markdown-toc end -->
 # Get the latest sources:
 
     $ git pull
@@ -102,13 +87,13 @@ Todo: turn this into a script in `admin-tools`
 
 	$ twine check dist/trepan3k-$__version__*
 
-# Release on github
+# Release on GitHub
 
 Goto https://github.com/rocky/python3-trepan/releases/new
 
-Set version, copy in `NEWS.md` item, upload binaries.
+Set the version, copy the `NEWS.md` item, and upload the binaries.
 
-Now check the *tagged* release. (Checking the untagged release was previously done).
+Now check the *tagged* release. (Checking the untagged release was previously done.)
 
 Todo: turn this into a script in `admin-tools`
 
@@ -136,4 +121,4 @@ Check on https://pypi.org/project/trepan3k/
 
 # Bump version to dev
 
-In `trepan/version.py`, bump number and add `.dev0`.
+In `trepan/version.py`, bump the number and add `.dev0`.
