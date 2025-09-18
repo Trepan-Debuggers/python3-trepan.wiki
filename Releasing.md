@@ -93,6 +93,11 @@ Goto https://github.com/rocky/python3-trepan/releases/new
 
 Set the version, copy the `NEWS.md` item, and upload the binaries.
 
+# Pull tag:
+
+    $ git pull --tags
+
+
 Now check the *tagged* release. (Checking the untagged release was previously done.)
 
 Todo: turn this into a script in `admin-tools`
@@ -111,13 +116,9 @@ Todo: turn this into a script in `admin-tools`
 
 Check on https://pypi.org/project/trepan3k/
 
-# Pull tag:
-
-    $ git pull --tags
-
 # Move dist files to the``uploaded`` directory
-
-	$ mv -v dist/trepan3k-${__version__}* dist/uploaded
+        $ mkdir dist/uploaded/$__version__/
+	$ mv -v dist/trepan3k-${__version__}* dist/uploaded/$__version__/
 
 # Bump version to dev
 
