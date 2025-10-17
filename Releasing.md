@@ -21,7 +21,7 @@ $ git commit -m"Get ready for release $__version__" .
 
 ```console
 $ make ChangeLog
-$ codespell ChangeLog
+$ head -n 500 ChangeLog | codespell -
 ```
 
 #  Update NEWS.md from ChangeLog:
