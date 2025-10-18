@@ -24,7 +24,7 @@ $ make ChangeLog
 $ head -n 500 ChangeLog | codespell -
 ```
 
-#  Update NEWS.md from ChangeLog:
+#  Update NEWS.md from ChangeLog
 
 ```console
 $ emacs NEWS.md
